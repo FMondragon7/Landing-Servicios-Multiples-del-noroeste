@@ -74,7 +74,7 @@ Comentarios nuevos en Figma (`01_Home`, 2026-12-02, ErikaGlz). Agrupados por la 
 - [x] Títulos en mayúsculas, incluido el texto del botón "Contacto".
 
 #### 42:71 — Equipo (estadísticas)
-- [ ] Poner "Clientes", "Años" y "Proyectos" en mayúsculas.
+- [x] Poner "Clientes", "Años" y "Proyectos" en mayúsculas.
 
 #### 42:74 — Título y texto de una sección
 - [ ] Revisar el espaciado entre título y texto.
