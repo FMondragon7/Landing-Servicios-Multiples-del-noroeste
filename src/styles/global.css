@@ -184,6 +184,7 @@ h3 {
 .btn--primary {
 	background: var(--brand);
 	color: var(--text);
+	text-transform: uppercase;
 }
 
 .btn--primary:hover {
