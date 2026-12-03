@@ -58,5 +58,50 @@ FAQ `16/700` pregunta · email footer `90/100/-9` · nav/footer `16/600` (PJS) �
 ### Fase 7 — Ensamblaje y verificación
 - [x] `layouts/Layout.astro` + `pages/index.astro`
 - [x] `astro check` y `astro build` sin errores
-- [ ] Revisión visual contra los PNG de Figma (400px / 1440px)
-- [ ] Reemplazar placeholders por los assets reales
+- [x] Revisión visual contra los PNG de Figma (400px / 1440px)
+- [x] Reemplazar placeholders por los assets reales
+
+### Fase 8 — Comentarios de revisión de Figma (pendientes)
+Comentarios nuevos en Figma (`01_Home`, 2026-12-02, ErikaGlz). Agrupados por la captura/nodo comentado; la sección es inferida a partir del texto del comentario.
+
+#### 42:65 — Sección con tag negro (posible Hero/Especialidades)
+- [ ] Alinear las líneas hasta el fondo del contenedor.
+- [ ] Revisar el padding: el tag negro se ve muy separado del borde del contenedor.
+- [ ] Títulos en mayúsculas y con menos bold.
+- [ ] Mayúsculas en todos los títulos.
+
+#### 42:68 — Header / navegación
+- [ ] Títulos en mayúsculas, incluido el texto del botón "Contacto".
+
+#### 42:71 — Equipo (estadísticas)
+- [ ] Poner "Clientes", "Años" y "Proyectos" en mayúsculas.
+
+#### 42:74 — Título y texto de una sección
+- [ ] Revisar el espaciado entre título y texto.
+
+#### 42:77 — Portafolio / tarjetas
+- [ ] Mayúsculas en los textos (varios comentarios).
+- [ ] Hacer la flechita más grande y alinearla a la derecha.
+- [ ] Mayúsculas en todo el texto.
+
+#### 42:80 — Nosotros
+- [ ] Colocar la foto debajo de todo el bloque de texto de la sección "Nosotros".
+
+#### 42:83 — FAQ
+- [ ] Permitir que cada sección se abra y cierre al hacer clic en las flechitas, como en el diseño.
+
+#### 42:86 — Portafolio (móvil)
+- [ ] Ocultar las flechitas y las barras en la versión móvil.
+
+#### 42:89 — Foto desfasada (Equipo/Nosotros)
+- [ ] Corregir la foto desfasada (si hace falta otra, pedirla).
+
+#### 42:92 — Sección con datos
+- [ ] Alinear los textos al centro.
+- [ ] Los últimos dos datos deben quedar uno al lado del otro.
+
+#### 42:95 — Clientes
+- [ ] Alinear todos los logos en una sola fila horizontal.
+
+#### 42:98 — Footer
+- [ ] Alinear las secciones de manera vertical.
