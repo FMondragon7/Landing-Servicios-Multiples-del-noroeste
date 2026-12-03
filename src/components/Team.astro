@@ -10,6 +10,7 @@ import { team } from '../data/site';
 				<h2 class="section-title">{team.title}</h2>
 				<p class="team__body">{team.body}</p>
 			</div>
+			<div class="team__photo" aria-hidden="true"></div>
 		</div>
 
 		<div class="team__stats">
@@ -55,6 +56,10 @@ import { team } from '../data/site';
 		align-content: center;
 		gap: 20px;
 		padding: 48px;
+	}
+
+	.team__photo {
+		display: none;
 	}
 
 	.team__body {
@@ -148,17 +153,26 @@ import { team } from '../data/site';
 
 	@media (max-width: 640px) {
 		.team__feature {
-			grid-template-columns: 1fr;
-			align-content: start;
+			display: flex;
+			flex-direction: column;
 			min-height: 520px;
-			background-size: cover;
-			background-position: center;
+			background-image: none;
 		}
 
 		.team__copy {
-			align-self: start;
+			align-self: stretch;
 			padding: 28px 24px;
 			background-color: var(--white);
+		}
+
+		.team__photo {
+			display: block;
+			flex: 1;
+			min-height: 280px;
+			background-image: var(--team-image);
+			background-size: cover;
+			background-position: center top;
+			background-repeat: no-repeat;
 		}
 
 		.team__stats {

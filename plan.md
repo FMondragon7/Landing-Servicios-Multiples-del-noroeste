@@ -90,10 +90,10 @@ Comentarios nuevos en Figma (`01_Home`, 2026-12-02, ErikaGlz). Agrupados por la 
 - [ ] Permitir que cada sección se abra y cierre al hacer clic en las flechitas, como en el diseño.
 
 #### 42:86 — Portafolio (móvil)
-- [ ] Ocultar las flechitas y las barras en la versión móvil.
+- [x] Ocultar las flechitas y las barras en la versión móvil.
 
-#### 42:89 — Foto desfasada (Equipo/Nosotros)
-- [ ] Corregir la foto desfasada (si hace falta otra, pedirla).
+#### 42:89 — Equipo (foto en móvil)
+- [x] Colocar la foto debajo del texto en móvil y mostrar la parte superior (persona completa).
 
 #### 42:92 — Sección con datos
 - [ ] Alinear los textos al centro.
