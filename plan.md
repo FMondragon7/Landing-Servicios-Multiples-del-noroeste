@@ -99,8 +99,8 @@ Comentarios nuevos en Figma (`01_Home`, 2026-12-02, ErikaGlz). Agrupados por la 
 - [x] Colocar la foto debajo del texto en móvil y mostrar la parte superior (persona completa).
 
 #### 42:92 — Sección con datos
-- [ ] Alinear los textos al centro.
-- [ ] Los últimos dos datos deben quedar uno al lado del otro.
+- [x] Alinear los textos al centro en móvil.
+- [x] Los últimos dos datos deben quedar uno al lado del otro (Clientes ocupa el ancho completo y Años/Proyectos van lado a lado).
 
 #### 42:95 — Clientes
 - [ ] Alinear todos los logos en una sola fila horizontal.
