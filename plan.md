@@ -84,7 +84,7 @@ Comentarios nuevos en Figma (`01_Home`, 2026-12-02, ErikaGlz). Agrupados por la 
 - [x] Hacer la flecha del correo más grande y alinearla a la derecha.
 
 #### 42:80 — Nosotros
-- [ ] Colocar la foto debajo de todo el bloque de texto de la sección "Nosotros".
+- [x] En móvil, colocar la foto debajo de todo el bloque de texto (en desktop se mantiene igual).
 
 #### 42:83 — FAQ
 - [ ] Permitir que cada sección se abra y cierre al hacer clic en las flechitas, como en el diseño.
