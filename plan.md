@@ -76,8 +76,8 @@ Comentarios nuevos en Figma (`01_Home`, 2026-12-02, ErikaGlz). Agrupados por la 
 #### 42:71 — Equipo (estadísticas)
 - [x] Poner "Clientes", "Años" y "Proyectos" en mayúsculas.
 
-#### 42:74 — Título y texto de una sección
-- [ ] Revisar el espaciado entre título y texto.
+#### 42:74 — FAQ (pregunta / respuesta)
+- [x] Reducir el espaciado (padding-bottom) entre la pregunta y la respuesta.
 
 #### 42:77 — Portafolio / tarjetas
 - [ ] Mayúsculas en los textos (varios comentarios).
