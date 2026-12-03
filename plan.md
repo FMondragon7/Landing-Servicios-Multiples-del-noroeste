@@ -72,6 +72,7 @@ Comentarios nuevos en Figma (`01_Home`, 2026-12-02, ErikaGlz). Agrupados por la 
 
 #### 42:68 — Header / navegación
 - [x] Títulos en mayúsculas, incluido el texto del botón "Contacto".
+- [x] Reducir el logo en móvil para que quepa junto a la hamburguesa.
 
 #### 42:71 — Equipo (estadísticas)
 - [x] Poner "Clientes", "Años" y "Proyectos" en mayúsculas.
@@ -92,6 +93,7 @@ Comentarios nuevos en Figma (`01_Home`, 2026-12-02, ErikaGlz). Agrupados por la 
 #### 42:86 — Portafolio (móvil)
 - [x] Ocultar las flechitas y las barras en la versión móvil.
 - [x] Agregar swipe para deslizar el carrusel (móvil y desktop).
+- [x] Corregir el desborde horizontal de los items en desktop (Swiper aplicaba `margin-left:auto` y el viewport crecía al ancho del contenido).
 
 #### 42:89 — Equipo (foto en móvil)
 - [x] Colocar la foto debajo del texto en móvil y mostrar la parte superior (persona completa).
