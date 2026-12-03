@@ -91,6 +91,7 @@ Comentarios nuevos en Figma (`01_Home`, 2026-12-02, ErikaGlz). Agrupados por la 
 
 #### 42:86 — Portafolio (móvil)
 - [x] Ocultar las flechitas y las barras en la versión móvil.
+- [x] Agregar swipe para deslizar el carrusel (móvil y desktop).
 
 #### 42:89 — Equipo (foto en móvil)
 - [x] Colocar la foto debajo del texto en móvil y mostrar la parte superior (persona completa).

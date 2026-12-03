@@ -146,6 +146,13 @@ const items = portfolio.items;
 	.portfolio__viewport {
 		overflow: hidden;
 		margin-right: calc(var(--gutter) * -1);
+		touch-action: pan-y;
+		cursor: grab;
+		user-select: none;
+	}
+
+	.portfolio__track.is-dragging {
+		cursor: grabbing;
 	}
 
 	.portfolio__track {
@@ -294,24 +301,103 @@ const items = portfolio.items;
 			});
 		};
 
-		const jump = (newIndex: number) => {
-			track.style.transition = 'none';
-			index = newIndex;
-			update();
-			requestAnimationFrame(() => {
-				track.style.transition = '';
-			});
-		};
-
 		const go = (dir: 1 | -1) => {
-			index += dir;
-			if (index > total) index = total;
-			else if (index < 1) index = 1;
-			else update();
+			index = Math.min(Math.max(index + dir, 1), total);
+			update();
 		};
 
 		prevBtn?.addEventListener('click', () => go(-1));
 		nextBtn?.addEventListener('click', () => go(1));
+
+		let pointerId: number | null = null;
+		let axis: 'x' | 'y' | null = null;
+		let startX = 0;
+		let startY = 0;
+		let startIndex = 1;
+		let dragX = 0;
+		let suppressClick = false;
+
+		const endDrag = () => {
+			pointerId = null;
+			axis = null;
+			track.style.transition = '';
+			track.classList.remove('is-dragging');
+		};
+
+		const onPointerDown = (event: PointerEvent) => {
+			if (event.pointerType === 'mouse' && event.button !== 0) return;
+			pointerId = event.pointerId;
+			axis = null;
+			startX = event.clientX;
+			startY = event.clientY;
+			startIndex = index;
+			dragX = 0;
+			suppressClick = false;
+			track.style.transition = 'none';
+			track.classList.add('is-dragging');
+		};
+
+		const onPointerMove = (event: PointerEvent) => {
+			if (pointerId === null || event.pointerId !== pointerId) return;
+			const dx = event.clientX - startX;
+			const dy = event.clientY - startY;
+
+			if (axis === null) {
+				if (Math.abs(dx) < 6 && Math.abs(dy) < 6) return;
+				axis = Math.abs(dx) > Math.abs(dy) ? 'x' : 'y';
+				if (axis === 'y') {
+					endDrag();
+					return;
+				}
+			}
+
+			if (axis !== 'x') return;
+
+			dragX = dx;
+			if (Math.abs(dx) > 4) {
+				event.preventDefault();
+				track.style.transform = `translate3d(${-(startIndex - 1) * step + dx}px, 0, 0)`;
+			}
+		};
+
+		const onPointerUp = (event: PointerEvent) => {
+			if (pointerId === null || event.pointerId !== pointerId) return;
+			const threshold = Math.min(step * 0.2, 80) || 40;
+			const dx = dragX;
+
+			endDrag();
+
+			if (dx <= -threshold) {
+				suppressClick = true;
+				go(1);
+			} else if (dx >= threshold) {
+				suppressClick = true;
+				go(-1);
+			} else if (Math.abs(dx) > 8) {
+				suppressClick = true;
+				update();
+			} else {
+				update();
+			}
+		};
+
+		viewport.addEventListener('pointerdown', onPointerDown);
+		window.addEventListener('pointermove', onPointerMove, { passive: false });
+		window.addEventListener('pointerup', onPointerUp);
+		window.addEventListener('pointercancel', onPointerUp);
+
+		track.addEventListener(
+			'click',
+			(event) => {
+				if (!suppressClick) return;
+				event.preventDefault();
+				event.stopPropagation();
+				suppressClick = false;
+			},
+			true
+		);
+
+		track.addEventListener('dragstart', (event) => event.preventDefault());
 
 		const onResize = () => {
 			measure();
