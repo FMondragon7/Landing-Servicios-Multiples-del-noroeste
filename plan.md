@@ -79,10 +79,9 @@ Comentarios nuevos en Figma (`01_Home`, 2026-12-02, ErikaGlz). Agrupados por la 
 #### 42:74 — FAQ (pregunta / respuesta)
 - [x] Reducir el espaciado (padding-bottom) entre la pregunta y la respuesta.
 
-#### 42:77 — Portafolio / tarjetas
-- [ ] Mayúsculas en los textos (varios comentarios).
-- [ ] Hacer la flechita más grande y alinearla a la derecha.
-- [ ] Mayúsculas en todo el texto.
+#### 42:77 — Footer
+- [x] Mayúsculas en todos los textos del footer ("Contáctanos", marca, nav y legal).
+- [x] Hacer la flecha del correo más grande y alinearla a la derecha.
 
 #### 42:80 — Nosotros
 - [ ] Colocar la foto debajo de todo el bloque de texto de la sección "Nosotros".
