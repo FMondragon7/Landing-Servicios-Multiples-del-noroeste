@@ -4,18 +4,36 @@ import { clients } from '../data/site';
 
 <section class="clients">
 	<div class="container clients__inner">
-		{
-			clients.map((client) => (
-				<img
-					class="clients__logo"
-					src={client.logo}
-					alt={client.name}
-					width="200"
-					height="60"
-					loading="lazy"
-				/>
-			))
-		}
+		<div class="clients__track">
+			<div class="clients__group">
+				{
+					clients.map((client) => (
+						<img
+							class="clients__logo"
+							src={client.logo}
+							alt={client.name}
+							width="200"
+							height="60"
+							loading="lazy"
+						/>
+					))
+				}
+			</div>
+			<div class="clients__group" aria-hidden="true">
+				{
+					clients.map((client) => (
+						<img
+							class="clients__logo"
+							src={client.logo}
+							alt=""
+							width="200"
+							height="60"
+							loading="lazy"
+						/>
+					))
+				}
+			</div>
+		</div>
 	</div>
 </section>
 
@@ -24,12 +42,19 @@ import { clients } from '../data/site';
 		padding-block: 64px 96px;
 	}
 
-	.clients__inner {
+	.clients__track {
 		display: flex;
-		flex-wrap: wrap;
 		align-items: center;
 		justify-content: space-between;
 		gap: 48px;
+	}
+
+	.clients__group {
+		display: contents;
+	}
+
+	.clients__group[aria-hidden='true'] {
+		display: none;
 	}
 
 	.clients__logo {
@@ -53,12 +78,51 @@ import { clients } from '../data/site';
 		}
 
 		.clients__inner {
-			justify-content: center;
-			gap: 32px;
+			overflow: hidden;
+		}
+
+		.clients__track {
+			flex-wrap: nowrap;
+			justify-content: flex-start;
+			gap: 0;
+			width: max-content;
+			animation: clients-marquee 40s linear infinite;
+		}
+
+		.clients__track:hover {
+			animation-play-state: paused;
+		}
+
+		.clients__group {
+			display: flex;
+			align-items: center;
+			gap: 40px;
+			padding-right: 40px;
+		}
+
+		.clients__group[aria-hidden='true'] {
+			display: flex;
 		}
 
 		.clients__logo {
+			height: 40px;
 			max-height: 40px;
+		}
+	}
+
+	@keyframes clients-marquee {
+		from {
+			transform: translateX(0);
+		}
+
+		to {
+			transform: translateX(-50%);
+		}
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.clients__track {
+			animation: none;
 		}
 	}
 </style>

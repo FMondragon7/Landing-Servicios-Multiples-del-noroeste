@@ -103,7 +103,8 @@ Comentarios nuevos en Figma (`01_Home`, 2026-12-02, ErikaGlz). Agrupados por la 
 - [x] Los últimos dos datos deben quedar uno al lado del otro (Clientes ocupa el ancho completo y Años/Proyectos van lado a lado).
 
 #### 42:95 — Clientes
-- [ ] Alinear todos los logos en una sola fila horizontal.
+- [x] Alinear todos los logos en una sola fila horizontal.
+- [x] En móvil, marquee continuo (movimiento lento sin parar) que se pausa al hacer hover.
 
 #### 42:98 — Footer
 - [ ] Alinear las secciones de manera vertical.
