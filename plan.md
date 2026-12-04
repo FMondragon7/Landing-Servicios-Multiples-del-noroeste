@@ -107,4 +107,4 @@ Comentarios nuevos en Figma (`01_Home`, 2026-12-02, ErikaGlz). Agrupados por la 
 - [x] En móvil, marquee continuo (movimiento lento sin parar) que se pausa al hacer hover.
 
 #### 42:98 — Footer
-- [ ] Alinear las secciones de manera vertical.
+- [x] Alinear las secciones de la página de manera vertical en móvil.
