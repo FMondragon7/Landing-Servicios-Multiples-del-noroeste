@@ -87,8 +87,8 @@ Comentarios nuevos en Figma (`01_Home`, 2026-12-02, ErikaGlz). Agrupados por la 
 #### 42:80 — Nosotros
 - [x] En móvil, colocar la foto debajo de todo el bloque de texto (en desktop se mantiene igual).
 
-#### 42:83 — FAQ
-- [ ] Permitir que cada sección se abra y cierre al hacer clic en las flechitas, como en el diseño.
+#### 42:83 — Áreas de especialización (móvil)
+- [x] Industrial siempre visible; Empresarial, Residencial, Gubernamental y "Diseño, planos y trámites" colapsables, con varios abiertos a la vez y sin el fondo destacado de Industrial.
 
 #### 42:86 — Portafolio (móvil)
 - [x] Ocultar las flechitas y las barras en la versión móvil.

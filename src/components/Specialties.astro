@@ -1,5 +1,6 @@
 ---
 import { specialties } from '../data/site';
+import Icon from './ui/Icon.astro';
 ---
 
 <section class="section specialties" id="servicios">
@@ -9,20 +10,33 @@ import { specialties } from '../data/site';
 			<h2 class="section-title">{specialties.title}</h2>
 		</div>
 
-		<div class="specialties__list">
+		<div class="specialties__list" data-areas>
 			{
 				specialties.items.map((area, index) => (
 					<article
 						class:list={['area', { 'is-active': index === 0 }]}
 						style={`--area-image: url('${area.image}')`}
+						data-area
 					>
-						<div class="area__head">
+						<button
+							class="area__head"
+							type="button"
+							aria-expanded={index === 0 ? 'true' : 'false'}
+							aria-controls={`area-panel-${index}`}
+						>
 							<span class="area__icon">
 								<img src={area.icon} alt="" width="40" height="40" loading="lazy" />
 							</span>
 							<span class="area__title">{area.title}</span>
+							<span class="area__caret">
+								<Icon name="chevron-down" size={20} />
+							</span>
+						</button>
+						<div class="area__panel" id={`area-panel-${index}`}>
+							<div class="area__panel-inner">
+								<p class="area__desc">{area.description}</p>
+							</div>
 						</div>
-						<p class="area__desc">{area.description}</p>
 					</article>
 				))
 			}
@@ -60,6 +74,8 @@ import { specialties } from '../data/site';
 	.area__head {
 		display: contents;
 		text-align: left;
+		pointer-events: none;
+		cursor: default;
 	}
 
 	.area__icon {
@@ -84,6 +100,15 @@ import { specialties } from '../data/site';
 		letter-spacing: -0.46px;
 		line-height: 1.1;
 		font-variation-settings: 'wdth' 96;
+	}
+
+	.area__caret {
+		display: none;
+	}
+
+	.area__panel,
+	.area__panel-inner {
+		display: contents;
 	}
 
 	.area__desc {
@@ -182,10 +207,23 @@ import { specialties } from '../data/site';
 
 	@media (max-width: 640px) {
 		.area {
-			grid-template-columns: 56px 1fr;
+			display: flex;
+			flex-direction: column;
+			align-items: stretch;
+			gap: 0;
+			padding: 16px;
+		}
+
+		.area__head {
+			display: grid;
+			grid-template-columns: 56px 1fr auto;
 			align-items: center;
 			gap: 16px;
-			padding: 16px;
+			width: 100%;
+			padding: 0;
+			text-align: left;
+			pointer-events: auto;
+			cursor: pointer;
 		}
 
 		.area__icon {
@@ -199,19 +237,46 @@ import { specialties } from '../data/site';
 			letter-spacing: -0.36px;
 		}
 
+		.area__caret {
+			display: grid;
+			place-items: center;
+			color: var(--text);
+			transition: transform 0.25s ease;
+		}
+
+		.area.is-open .area__caret {
+			transform: rotate(180deg);
+		}
+
+		.area.is-active .area__head {
+			pointer-events: none;
+			cursor: default;
+		}
+
+		.area__panel {
+			display: grid;
+			grid-template-rows: 0fr;
+			transition: grid-template-rows 0.3s ease;
+		}
+
+		.area__panel-inner {
+			display: block;
+			overflow: hidden;
+		}
+
+		.area.is-active .area__panel,
+		.area.is-open .area__panel {
+			grid-template-rows: 1fr;
+		}
+
 		.area__desc {
-			grid-column: 1 / -1;
+			padding-top: 12px;
 			font-size: 16px;
 		}
 
 		.area.is-active {
-			grid-template-columns: 56px 1fr;
-			justify-items: stretch;
-			align-content: start;
-			gap: 14px;
 			height: 350px;
-			min-height: 0;
-			max-height: none;
+			align-content: start;
 			padding: 16px;
 			border-radius: var(--radius);
 			background-color: #2d2d2d;
@@ -228,6 +293,17 @@ import { specialties } from '../data/site';
 			background-position:
 				center,
 				calc(100% + 330px) -10%;
+			background-repeat: no-repeat;
+		}
+
+		.area.is-active .area__head {
+			grid-template-columns: 1fr;
+			align-items: start;
+			gap: 12px;
+		}
+
+		.area.is-active .area__caret {
+			display: none;
 		}
 
 		.area.is-active .area__icon {
@@ -245,3 +321,24 @@ import { specialties } from '../data/site';
 		}
 	}
 </style>
+
+<script>
+	const areaList = document.querySelector<HTMLElement>('[data-areas]');
+	const areaMobile = window.matchMedia('(max-width: 640px)');
+
+	if (areaList) {
+		const items = Array.from(areaList.querySelectorAll<HTMLElement>('[data-area]'));
+
+		items.forEach((item, index) => {
+			if (index === 0) return;
+
+			const trigger = item.querySelector<HTMLButtonElement>('.area__head');
+
+			trigger?.addEventListener('click', () => {
+				if (!areaMobile.matches) return;
+				const isOpen = item.classList.toggle('is-open');
+				trigger.setAttribute('aria-expanded', String(isOpen));
+			});
+		});
+	}
+</script>
