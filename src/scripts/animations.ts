@@ -13,7 +13,8 @@ if (!prefersReducedMotion) {
 	const reveal = (
 		targets: string,
 		trigger: string,
-		vars: gsap.TweenVars = {}
+		vars: gsap.TweenVars = {},
+		start = 'top 82%'
 	) => {
 		const els = gsap.utils.toArray<HTMLElement>(targets);
 		if (!els.length) return;
@@ -27,7 +28,7 @@ if (!prefersReducedMotion) {
 			clearProps: 'opacity,transform',
 			scrollTrigger: {
 				trigger,
-				start: 'top 82%',
+				start,
 				once: true,
 			},
 			...vars,
@@ -172,10 +173,12 @@ if (!prefersReducedMotion) {
 		y: 34,
 		stagger: 0.12,
 	});
-	reveal('.footer__bottom-inner > *', '.footer__bottom', {
-		y: 24,
-		stagger: 0.1,
-	});
+	reveal(
+		'.footer__bottom-inner > *',
+		'.footer__bottom',
+		{ y: 24, stagger: 0.1 },
+		'top bottom'
+	);
 
 	const refresh = () => ScrollTrigger.refresh();
 	window.addEventListener('load', refresh);
