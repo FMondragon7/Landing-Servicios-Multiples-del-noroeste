@@ -217,10 +217,6 @@ export const clients = [
 	{ name: 'PepsiCo', logo: '/assets/images/logos/pepsico.svg' },
 	{ name: 'Poder Judicial de Baja California', logo: '/assets/images/logos/poder-judicial.svg' },
 	{ name: 'Gulfstream', logo: '/assets/images/logos/gulfstream.svg' },
-	{
-		name: 'Edificaciones Ecológicas',
-		logo: '/assets/images/logos/edificaciones-ecologicas.svg',
-	},
 	{ name: 'Fonesa', logo: '/assets/images/logos/fonesa.svg' },
 	{ name: 'Silza', logo: '/assets/images/logos/silza.svg' },
 ];
