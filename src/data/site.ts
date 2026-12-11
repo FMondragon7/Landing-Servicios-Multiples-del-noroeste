@@ -110,12 +110,13 @@ export const portfolio = {
 			year: '',
 			description:
 				'Proyecto de diseño y construcción de oficinas para expansión empresarial. Se integraron espacios funcionales y elementos visuales tales como gama cromática, materiales y elementos arquitectónicos para representar la identidad corporativa de la empresa',
-			cover: '/assets/images/portafolio/oficinas-gas-silza/1.jpg',
+			cover: '/assets/images/portafolio/oficinas-gas-silza/1.webp',
 			gallery: [
-				'/assets/images/portafolio/oficinas-gas-silza/1.jpg',
-				'/assets/images/portafolio/oficinas-gas-silza/2.jpg',
-				'/assets/images/portafolio/oficinas-gas-silza/3.jpg',
-				'/assets/images/portafolio/oficinas-gas-silza/4.jpg',
+				'/assets/images/portafolio/oficinas-gas-silza/1.webp',
+				'/assets/images/portafolio/oficinas-gas-silza/2.webp',
+				'/assets/images/portafolio/oficinas-gas-silza/3.webp',
+				'/assets/images/portafolio/oficinas-gas-silza/4.webp',
+				'/assets/images/portafolio/oficinas-gas-silza/5.webp',
 			],
 		},
 		{
