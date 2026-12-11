@@ -21,10 +21,11 @@ de romperse.
 | `areas/residencial.jpg` | Fondo de la fila "Residencial" | 1230×430 |
 | `areas/gubernamental.jpg` | Fondo de la fila "Gubernamental" | 1230×430 |
 | `areas/diseno-planos-tramites.jpg` | Fondo de la fila "Diseño, planos y trámites" | 1230×430 |
-| `portafolio/remodelacion-laboratorio-quimico/1.jpg` | Portada del proyecto | 394×490 |
-| `portafolio/casa-cantera/1.jpg` | Portada del proyecto | |
-| `portafolio/oficinas-pjbc/1.jpg` | Portada del proyecto | |
-| *Galerías (2-4.jpg): pendientes de parte del cliente* |
+| `portafolio/oficinas-gas-silza/1.jpg` … `4.jpg` | Portada (`1.jpg`, 394×490) + galería del proyecto | `1.jpg`: 394×490 |
+| `portafolio/laboratorio-quimico-cfe/1.jpg` … `4.jpg` | Portada + galería del proyecto | |
+| `portafolio/proyectos-pjbc/1.jpg` … `4.jpg` | Portada + galería del proyecto | |
+| `portafolio/casa-adara/1.jpg` … `4.jpg` | Portada + galería del proyecto | |
+| `portafolio/casa-alba/1.jpg` … `4.jpg` | Portada + galería del proyecto | |
 | `equipo/equipo-1.png` | Foto de la sección "Profesionales, siempre" | 814×450 |
 | `logos/pepsico.svg` | Franja de clientes | ~200×40 |
 | `logos/poder-judicial.svg` | Franja de clientes | |
