@@ -165,7 +165,7 @@ export const team = {
 			dark: true,
 		},
 		{
-			value: '7',
+			value: '15',
 			sign: '+',
 			label: 'Años',
 			caption: 'De experiencia en el mercado',
