@@ -125,12 +125,14 @@ export const portfolio = {
 			year: '',
 			description:
 				'Supervisión y ejecución de remodelación en laboratorio químico de la Comisión Federal de Electricidad (CFE). Desarrollo de trabajos de remodelación desarrollados bajo estrictos lineamientos de seguridad y protocolos institucionales, garantizando el cumplimiento de los estándares requeridos para la ejecución de los trabajos en las instalaciones',
-			cover: '/assets/images/portafolio/laboratorio-quimico-cfe/1.jpg',
+			cover: '/assets/images/portafolio/laboratorio-quimico-cfe/5.webp',
 			gallery: [
-				'/assets/images/portafolio/laboratorio-quimico-cfe/1.jpg',
-				'/assets/images/portafolio/laboratorio-quimico-cfe/2.jpg',
-				'/assets/images/portafolio/laboratorio-quimico-cfe/3.jpg',
-				'/assets/images/portafolio/laboratorio-quimico-cfe/4.jpg',
+				'/assets/images/portafolio/laboratorio-quimico-cfe/1.webp',
+				'/assets/images/portafolio/laboratorio-quimico-cfe/2.webp',
+				'/assets/images/portafolio/laboratorio-quimico-cfe/3.webp',
+				'/assets/images/portafolio/laboratorio-quimico-cfe/4.webp',
+				'/assets/images/portafolio/laboratorio-quimico-cfe/5.webp',
+				'/assets/images/portafolio/laboratorio-quimico-cfe/6.webp',
 			],
 		},
 		{
