@@ -143,12 +143,14 @@ export const portfolio = {
 			year: '',
 			description:
 				'Desarrollo de diversas obras dentro de las instalaciones del Poder Judicial de Baja California, las cuales se presentaron en diversas áreas mediante trabajos de remodelación en oficinas, rehabilitación de fachadas, instalación de películas de control solar en puertas y ventanas, trabajos de obra civil, adecuación de áreas de estacionamiento, entre otros',
-			cover: '/assets/images/portafolio/proyectos-pjbc/1.jpg',
+			cover: '/assets/images/portafolio/proyectos-pjbc/1.webp',
 			gallery: [
-				'/assets/images/portafolio/proyectos-pjbc/1.jpg',
-				'/assets/images/portafolio/proyectos-pjbc/2.jpg',
-				'/assets/images/portafolio/proyectos-pjbc/3.jpg',
-				'/assets/images/portafolio/proyectos-pjbc/4.jpg',
+				'/assets/images/portafolio/proyectos-pjbc/1.webp',
+				'/assets/images/portafolio/proyectos-pjbc/2.webp',
+				'/assets/images/portafolio/proyectos-pjbc/3.webp',
+				'/assets/images/portafolio/proyectos-pjbc/4.webp',
+				'/assets/images/portafolio/proyectos-pjbc/5.webp',
+				'/assets/images/portafolio/proyectos-pjbc/6.webp',
 			],
 		},
 		{
