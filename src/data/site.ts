@@ -155,12 +155,17 @@ export const portfolio = {
 			year: '',
 			description:
 				'Construcción de un departamento en el segundo piso en un residencial en la Zona Dorada de la ciudad. En este proyecto se construyó con un sistema de columnas, vigas metálicas, steel deck revestido en entrepiso, y muros de block. Se conservó el estilo arquitectónico preexistente para generar una sensación de cohesividad y armonía en la construcción',
-			cover: '/assets/images/portafolio/casa-adara/1.jpg',
+			cover: '/assets/images/portafolio/casa-adara/1.webp',
 			gallery: [
-				'/assets/images/portafolio/casa-adara/1.jpg',
-				'/assets/images/portafolio/casa-adara/2.jpg',
-				'/assets/images/portafolio/casa-adara/3.jpg',
-				'/assets/images/portafolio/casa-adara/4.jpg',
+				'/assets/images/portafolio/casa-adara/1.webp',
+				'/assets/images/portafolio/casa-adara/2.webp',
+				'/assets/images/portafolio/casa-adara/3.webp',
+				'/assets/images/portafolio/casa-adara/4.webp',
+				'/assets/images/portafolio/casa-adara/5.webp',
+				'/assets/images/portafolio/casa-adara/6.webp',
+				'/assets/images/portafolio/casa-adara/7.webp',
+				'/assets/images/portafolio/casa-adara/8.webp',
+				'/assets/images/portafolio/casa-adara/9.webp',
 			],
 		},
 		{
