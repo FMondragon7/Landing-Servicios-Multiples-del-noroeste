@@ -23,7 +23,7 @@ const projects = portfolio.items;
 				<div class="modal__info">
 					<p class="modal__eyebrow">
 						{project.category}
-						<span class="modal__year">{project.year}</span>
+						{project.year ? <span class="modal__year">{project.year}</span> : null}
 					</p>
 					<h3 class="modal__title" id={`titulo-${project.slug}`}>
 						{project.title}
